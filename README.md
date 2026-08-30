@@ -2,7 +2,7 @@
 
 > A personal Laravel-based management system prototype for restaurant operations.
 
-This project demonstrates a complete restaurant workflow covering menu items, tables, reservations, orders, customers, employees, authentication, role-based access, dashboards, and reports. It is a self-initiated portfolio project developed with support from AI-assisted tools and reviewed by the developer.
+This project demonstrates a complete restaurant workflow covering menu items, tables, reservations, orders, customers, employees, authentication, role-based access, dashboards, and reports. It is a self-initiated portfolio project reviewed by the developer.
 
 ## Features
 
